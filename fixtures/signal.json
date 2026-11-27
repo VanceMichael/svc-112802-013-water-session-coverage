@@ -40,5 +40,25 @@
       "SYN-R8-9",
       "SYN-R8-10"
     ]
+  },
+  {
+    "id": "SIG-11",
+    "kind": "返岸",
+    "venue": "V-7",
+    "group": "R-8",
+    "people": 1,
+    "personKeys": [
+      "SYN-R8-8"
+    ],
+    "effectiveAt": "2026-12-05T10:24:00+08:00",
+    "source": "西浮桥清点员"
+  },
+  {
+    "id": "SIG-12",
+    "kind": "值守接手",
+    "venue": "V-9",
+    "responder": "D8",
+    "effectiveAt": "2026-12-05T10:38:00+08:00",
+    "source": "湾西负责人"
   }
 ]
