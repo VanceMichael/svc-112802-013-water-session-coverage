@@ -1,0 +1,23 @@
+[
+  {
+    "id": "R-8",
+    "className": "公开",
+    "brief": "V-7:v1",
+    "people": 10,
+    "venue": "V-7"
+  },
+  {
+    "id": "R-9",
+    "className": "精英",
+    "brief": "V-8:v1",
+    "people": 12,
+    "venue": "V-8"
+  },
+  {
+    "id": "R-10",
+    "className": "公开",
+    "brief": "V-9:v2",
+    "people": 6,
+    "venue": "V-9"
+  }
+]

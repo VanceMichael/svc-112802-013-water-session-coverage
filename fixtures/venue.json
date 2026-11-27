@@ -1,0 +1,23 @@
+[
+  {
+    "id": "V-7",
+    "zone": "湾东",
+    "sector": "east-in",
+    "backupWindow": "V-8",
+    "capacity": 16
+  },
+  {
+    "id": "V-8",
+    "zone": "湾东",
+    "sector": "east-out",
+    "backupWindow": "V-9",
+    "capacity": 14
+  },
+  {
+    "id": "V-9",
+    "zone": "湾西",
+    "sector": "west-in",
+    "backupWindow": null,
+    "capacity": 16
+  }
+]

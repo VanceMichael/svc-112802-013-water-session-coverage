@@ -1,0 +1,44 @@
+[
+  {
+    "id": "SIG-7",
+    "kind": "封航",
+    "venue": "V-7",
+    "effectiveAt": "2026-12-05T10:03+08:00"
+  },
+  {
+    "id": "SIG-8",
+    "kind": "返岸",
+    "venue": "V-7",
+    "group": "R-8",
+    "people": 8,
+    "effectiveAt": "2026-12-05T10:19+08:00",
+    "personKeys": [
+      "SYN-R8-1",
+      "SYN-R8-2",
+      "SYN-R8-3",
+      "SYN-R8-4",
+      "SYN-R8-5",
+      "SYN-R8-6",
+      "SYN-R8-7",
+      "SYN-R8-8"
+    ]
+  },
+  {
+    "id": "SIG-9",
+    "kind": "恢复",
+    "venue": "V-8",
+    "effectiveAt": "2026-12-05T10:26+08:00"
+  },
+  {
+    "id": "SIG-10",
+    "kind": "返岸",
+    "venue": "V-7",
+    "group": "R-8",
+    "people": 2,
+    "effectiveAt": "2026-12-05T10:37+08:00",
+    "personKeys": [
+      "SYN-R8-9",
+      "SYN-R8-10"
+    ]
+  }
+]

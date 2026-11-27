@@ -1,0 +1,20 @@
+[
+  {
+    "id": "D7",
+    "seats": 14,
+    "sectors": [
+      "east-in",
+      "east-out"
+    ],
+    "releaseStatus": "待返岸"
+  },
+  {
+    "id": "D8",
+    "seats": 16,
+    "sectors": [
+      "east-out",
+      "west-in"
+    ],
+    "releaseStatus": "可值守"
+  }
+]
