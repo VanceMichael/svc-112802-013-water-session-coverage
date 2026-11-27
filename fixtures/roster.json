@@ -4,7 +4,20 @@
     "className": "公开",
     "brief": "V-7:v1",
     "people": 10,
-    "venue": "V-7"
+    "venue": "V-7",
+    "personKeys": [
+      "SYN-R8-1",
+      "SYN-R8-2",
+      "SYN-R8-3",
+      "SYN-R8-4",
+      "SYN-R8-5",
+      "SYN-R8-6",
+      "SYN-R8-7",
+      "SYN-R8-8",
+      "SYN-R8-9",
+      "SYN-R8-10"
+    ],
+    "departedAt": "2026-12-05T09:45:00+08:00"
   },
   {
     "id": "R-9",

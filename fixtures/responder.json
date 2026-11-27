@@ -6,7 +6,11 @@
       "east-in",
       "east-out"
     ],
-    "releaseStatus": "待返岸"
+    "releaseStatus": "待返岸",
+    "onDutyFor": [
+      "V-7"
+    ],
+    "handoffArea": "湾东"
   },
   {
     "id": "D8",
@@ -15,6 +19,10 @@
       "east-out",
       "west-in"
     ],
-    "releaseStatus": "可值守"
+    "releaseStatus": "可值守",
+    "onDutyFor": [
+      "V-8"
+    ],
+    "handoffArea": "湾东"
   }
 ]
